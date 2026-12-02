@@ -4,6 +4,8 @@
 **Universidad:** UCB  
 **Sistema operativo:** Ubuntu 24.04.5 LTS
 
+Trabajo práctico de Arquitectura Computacional y Sistemas Operativos.
+
 ## Organización
 
 - Procesos_Hilos: ejercicios 1 al 9.
