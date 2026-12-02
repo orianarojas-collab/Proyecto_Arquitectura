@@ -1,0 +1,11 @@
+# Archivos compilados
+prueba
+*.o
+*.out
+
+# Imágenes de máquinas virtuales
+*.iso
+*.qcow2
+
+# Archivos temporales
+*~
